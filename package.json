@@ -1,19 +1,22 @@
 {
-  "name": "GetDiffSQL",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
-    "chardet": "^0.8.0",
-    "fs": "0.0.1-security",
-    "iconv-lite": "^0.5.0",
-    "path": "^0.12.7",
-    "ramda": "^0.26.1"
-  }
+    "iconv-lite": "^0.5.2",
+    "ramda": "^0.26.1",
+    "chardet": "^0.8.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "verify": "npm test",
+    "start": "node src/ComparadorSQL/index.js",
+    "comparar:sql": "node src/ComparadorSQL/index.js"
+  },
+  "version": "2.0.0",
+  "description": "Compara scripts SQL y genera un reporte de diferencias.",
+  "author": "Luis Angel Peña",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "ISC",
+  "main": "src/ComparadorSQL/index.js",
+  "name": "intelisis-comparador-sql"
 }
