@@ -2,6 +2,14 @@
 
 Compara scripts SQL y genera un reporte de diferencias.
 
+## Tecnologías relevantes
+
+- **Node.js `>=18`** (CommonJS, `node:fs`, `node:path`) y runner nativo **`node --test`**
+- **JavaScript** y **SQL (T-SQL / Intelisis)**
+- **Ramda `^0.26.1`**
+- **iconv-lite `^0.5.2`** y **chardet `^0.8.0`** (detección y lectura de archivos SQL en distintas codificaciones)
+- **Expresiones regulares** para normalización de cláusulas (`WITH (NOLOCK)`, `WITH (ROWLOCK)`) y comparación
+
 ## Requisitos
 
 - Node.js 18 o posterior.
